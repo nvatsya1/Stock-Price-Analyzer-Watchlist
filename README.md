@@ -1,1 +1,1 @@
-# Stock-Price-Analyzer-Watchlist
+# stock-price-analyzer-watchlist
